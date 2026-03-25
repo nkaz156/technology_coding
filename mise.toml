@@ -1,0 +1,7 @@
+[tools]
+python = "3.14.3"
+uv = "latest"
+
+[tasks.launch]
+description = "Run JupyterLab using the current python environment"
+run = "uv run jupyter lab"
